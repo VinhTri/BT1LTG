@@ -2,7 +2,7 @@
 
 ## Thông tin sinh viên
 - **Họ tên:** `<Điền họ tên của bạn>`
-- **Mã sinh viên:** `<Điền MaSV của bạn>`
+- **Mã sinh viên:** `BIT230407`
 - **Lớp:** `<Điền lớp của bạn>`
 - **Phiên bản Unity:** `6000.6.12f1` (Unity 6)
 - **Package Name:** `com.git.tranvinhtri`
@@ -40,3 +40,4 @@
 
 ## File cài đặt (Releases)
 - Bản Windows (`.zip` chứa `.exe`) và bản Android (`.apk`) được đính kèm tại mục **Releases** của repository này.
+
