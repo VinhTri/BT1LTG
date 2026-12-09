@@ -1,7 +1,7 @@
 # Cube Runner – Bài tập Unity Chương 1
 
 ## Thông tin sinh viên
-- **Họ tên:** `<Điền họ tên của bạn>`
+- **Họ tên:** `<Trần Vinh Trí>`
 - **Mã sinh viên:** `BIT230407`
 - **Lớp:** `<Điền lớp của bạn>`
 - **Phiên bản Unity:** `6000.6.12f1` (Unity 6)
